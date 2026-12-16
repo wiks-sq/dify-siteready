@@ -1,0 +1,51 @@
+identity:
+  name: audit_website
+  author: wiks-sq
+  label:
+    en_US: Audit website
+description:
+  human:
+    en_US: "Check a public website's TLS certificate, security headers, redirects, email spoofing protection and AI crawler access."
+  llm: "Audit a public website (launch checklist): TLS certificate expiry and settings, HTTP security headers and cookies, http/https and www redirects and canonical tag, SPF/DKIM/DMARC records, and which AI crawlers robots.txt blocks. Returns a prioritized fix list as Markdown. Use for public domains only."
+parameters:
+  - name: domain
+    type: string
+    required: true
+    label:
+      en_US: Domain
+    human_description:
+      en_US: Public domain name, for example example.com
+    llm_description: Public domain name to audit, for example example.com (no path needed)
+    form: llm
+  - name: check
+    type: select
+    required: false
+    default: all
+    label:
+      en_US: What to check
+    human_description:
+      en_US: Run every check or only one area
+    llm_description: "Area to check: all, tls, headers, redirects, email or ai_crawlers"
+    form: llm
+    options:
+      - value: all
+        label:
+          en_US: Everything
+      - value: tls
+        label:
+          en_US: TLS certificate
+      - value: headers
+        label:
+          en_US: Security headers
+      - value: redirects
+        label:
+          en_US: Redirects and canonical
+      - value: email
+        label:
+          en_US: SPF, DKIM and DMARC
+      - value: ai_crawlers
+        label:
+          en_US: AI crawler access
+extra:
+  python:
+    source: tools/audit_website.py

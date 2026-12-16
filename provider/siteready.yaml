@@ -1,0 +1,16 @@
+identity:
+  author: wiks-sq
+  name: siteready
+  label:
+    en_US: SiteReady Website Audit
+  description:
+    en_US: "Audit any public website: TLS certificate, security headers, redirects, SPF/DKIM/DMARC and AI crawler access, with a prioritized fix list."
+  icon: icon.svg
+  tags:
+    - utilities
+    - productivity
+tools:
+  - tools/audit_website.yaml
+extra:
+  python:
+    source: provider/siteready.py

@@ -1,0 +1,37 @@
+version: 1.0.0
+type: plugin
+author: wiks-sq
+name: siteready
+label:
+  en_US: SiteReady Website Audit
+description:
+  en_US: 'Audit any public website: TLS certificate, security headers, redirects, SPF/DKIM/DMARC and AI crawler access, with a prioritized fix list.'
+icon: icon.svg
+icon_dark: icon-dark.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/siteready.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: "1.0.0"
+created_at: 2026-12-16T23:19:36.085141159+02:00
+privacy: PRIVACY.md
+contact: hello@marginnotes.me
+network:
+  domains:
+    - siteready.marginnotes.me
+tags:
+  - utilities
+  - productivity
+repo: https://github.com/wiks-sq/dify-siteready
+verified: false
