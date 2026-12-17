@@ -25,3 +25,7 @@ Install the plugin. No API key or account is needed.
 - Server source (MCP): https://github.com/wiks-sq/siteready-mcp
 - Contact: https://github.com/wiks-sq/dify-siteready/issues
 - Privacy: [PRIVACY.md](PRIVACY.md)
+
+---
+
+Free and open source. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/wikssq) ☕
